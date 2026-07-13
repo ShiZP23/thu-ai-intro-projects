@@ -1,0 +1,4 @@
+model,best_validation_f1,test_accuracy,test_macro_f1,training_epochs
+MLP,0.8485,0.8618,0.8617,6
+TextCNN,0.8465,0.8509,0.8509,7
+BiLSTM,0.8387,0.8455,0.8451,6

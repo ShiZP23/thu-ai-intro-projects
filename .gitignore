@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.o
+*.so
+*.dylib
+*.exe
+
+# Course-provided or generated data
+corpus/
+data/
+*.bin
+train.txt
+validation.txt
+test.txt
+1_word.txt
+2_word.txt
+word2pinyin.txt
